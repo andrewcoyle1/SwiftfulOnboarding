@@ -105,7 +105,7 @@ struct DatePickerSlideView: View {
                                 .labelsHidden()
                         case .wheel:
                             DatePicker("", selection: $selectedDate, in: minimumDate...maximumDate, displayedComponents: datePickerComponents.displayedComponents)
-                                .datePickerStyle(.wheel)
+                                .onbWheelDatePickerStyle()
                                 .labelsHidden()
                         case .compact:
                             DatePicker("", selection: $selectedDate, in: minimumDate...maximumDate, displayedComponents: datePickerComponents.displayedComponents)
@@ -120,7 +120,7 @@ struct DatePickerSlideView: View {
                                 .labelsHidden()
                         case .wheel:
                             DatePicker("", selection: $selectedDate, in: minimumDate..., displayedComponents: datePickerComponents.displayedComponents)
-                                .datePickerStyle(.wheel)
+                                .onbWheelDatePickerStyle()
                                 .labelsHidden()
                         case .compact:
                             DatePicker("", selection: $selectedDate, in: minimumDate..., displayedComponents: datePickerComponents.displayedComponents)
@@ -135,7 +135,7 @@ struct DatePickerSlideView: View {
                                 .labelsHidden()
                         case .wheel:
                             DatePicker("", selection: $selectedDate, in: ...maximumDate, displayedComponents: datePickerComponents.displayedComponents)
-                                .datePickerStyle(.wheel)
+                                .onbWheelDatePickerStyle()
                                 .labelsHidden()
                         case .compact:
                             DatePicker("", selection: $selectedDate, in: ...maximumDate, displayedComponents: datePickerComponents.displayedComponents)
@@ -150,7 +150,7 @@ struct DatePickerSlideView: View {
                                 .labelsHidden()
                         case .wheel:
                             DatePicker("", selection: $selectedDate, displayedComponents: datePickerComponents.displayedComponents)
-                                .datePickerStyle(.wheel)
+                                .onbWheelDatePickerStyle()
                                 .labelsHidden()
                         case .compact:
                             DatePicker("", selection: $selectedDate, displayedComponents: datePickerComponents.displayedComponents)

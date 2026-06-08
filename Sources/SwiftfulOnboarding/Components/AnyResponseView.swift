@@ -5,7 +5,9 @@
 //  Created on 10/19/25.
 //
 
+#if canImport(UIKit)
 import UIKit
+#endif
 import SwiftUI
 
 public enum AnyResponseViewTransition: Sendable, Equatable {
@@ -44,7 +46,7 @@ struct AnyResponseView: View {
     var ctaButtonFormatData: OnbButtonFormatData = .default
     var onButtonClick: (@MainActor () -> Void)? = nil
 
-    private var corners: UIRectCorner {
+    private var corners: OnbRectCorner {
         switch style {
         case .bottom:
             return [.topLeft, .topRight]

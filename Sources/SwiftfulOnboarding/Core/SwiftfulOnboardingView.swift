@@ -57,7 +57,7 @@ public struct SwiftfulOnboardingView: View {
     }
 
     private var screenWidth: CGFloat {
-        UIScreen.main.bounds.width
+        platformScreenWidth
     }
 
     private func slideOpacity(for index: Int) -> Double {

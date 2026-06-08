@@ -16,7 +16,7 @@ public enum OnbMediaSize {
     case large
 
     var frame: (width: CGFloat?, height: CGFloat?) {
-        let isIPad = UIDevice.current.userInterfaceIdiom == .pad
+        let isIPad = platformIsIPad
 
         switch self {
         case .fixed(let width, let height):
@@ -33,7 +33,7 @@ public enum OnbMediaSize {
     }
 
     var frameSecondary: (width: CGFloat?, height: CGFloat?) {
-        let isIPad = UIDevice.current.userInterfaceIdiom == .pad
+        let isIPad = platformIsIPad
 
         switch self {
         case .fixed(let width, let height):

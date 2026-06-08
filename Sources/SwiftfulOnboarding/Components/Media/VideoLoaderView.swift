@@ -25,11 +25,15 @@ struct VideoLoaderView: View {
             .overlay(
                 Group {
                     if let player = player {
+                        #if canImport(UIKit)
                         if useSwiftUIVideoPlayer {
                             VideoPlayer(player: player)
                         } else {
                             SimpleVideoPlayerView(player: player, loop: loop)
                         }
+                        #else
+                        VideoPlayer(player: player)
+                        #endif
                     } else if URL(string: urlString) != nil {
                         ProgressView("Loading video...")
                     } else {
@@ -49,7 +53,8 @@ struct VideoLoaderView: View {
     }
 }
 
-// Custom video player without controls
+// Custom video player without controls (iOS only; macOS falls back to SwiftUI VideoPlayer)
+#if canImport(UIKit)
 struct SimpleVideoPlayerView: UIViewRepresentable {
     let player: AVPlayer
     let loop: Bool
@@ -90,6 +95,7 @@ struct SimpleVideoPlayerView: UIViewRepresentable {
         }
     }
 }
+#endif
 
 #Preview("With Controls") {
     VideoLoaderView(

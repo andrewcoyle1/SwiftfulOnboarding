@@ -74,7 +74,7 @@ struct AnyPickerSlideView: View {
                                 Text(option).tag(option)
                             }
                         }
-                        .pickerStyle(.wheel)
+                        .onbWheelPickerStyle()
                         .labelsHidden()
                     case .menu:
                         Picker("", selection: $selectedOption) {

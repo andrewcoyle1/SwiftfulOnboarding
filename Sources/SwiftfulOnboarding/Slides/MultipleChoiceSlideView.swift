@@ -5,7 +5,9 @@
 //  Created on 10/19/25.
 //
 
+#if canImport(UIKit)
 import UIKit
+#endif
 import SwiftUI
 
 public enum OnbSelectionBehavior: Sendable {
@@ -199,9 +201,9 @@ struct MultipleChoiceSlideView: View {
                             }
                             .background(
                                 LinearGradient(colors: [
-                                    Color(uiColor: .systemBackground).opacity(0.0),
-                                    Color(uiColor: .systemBackground).opacity(0.7),
-                                    Color(uiColor: .systemBackground).opacity(0.9)
+                                    Color.onbSystemBackground.opacity(0.0),
+                                    Color.onbSystemBackground.opacity(0.7),
+                                    Color.onbSystemBackground.opacity(0.9)
                                 ], startPoint: .top, endPoint: .bottom)
                             )
                         }

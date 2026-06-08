@@ -17,7 +17,7 @@ struct AnyResponseViewContainer: View {
     @State private var localIsShowing: Bool = false
 
     private var screenWidth: CGFloat {
-        UIScreen.main.bounds.width
+        platformScreenWidth
     }
 
     private var currentStyle: AnyResponseViewStyle {
@@ -72,7 +72,7 @@ struct AnyResponseViewContainer: View {
             }
         case .bottom:
             // Slide from bottom
-            return CGSize(width: 0, height: UIScreen.main.bounds.height)
+            return CGSize(width: 0, height: platformScreenHeight)
         }
     }
 
